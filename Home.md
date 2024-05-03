@@ -13,7 +13,11 @@ To make this solution scalable over multiple server instances we need a messagin
 Back end will provide this additional endpoints:
 
 ## architectural design
-
-
+![](http://www.tierarztpraxis-beeskow.de/images/doodle-chat.png)
 
 ## risk assessment
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
